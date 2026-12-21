@@ -3,7 +3,7 @@ module github.com/goravel/inertia
 go 1.26.1
 
 require (
-	github.com/goravel/framework v1.18.1-0.20261219033943-3aaed50b8ab7
+	github.com/goravel/framework v1.19.0
 	github.com/petaki/inertia-go v1.15.0
 	github.com/stretchr/testify v1.12.1
 )
